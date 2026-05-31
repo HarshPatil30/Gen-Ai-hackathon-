@@ -1,0 +1,6 @@
+pandas
+numpy
+ollama
+python-docx
+streamlit
+plotly

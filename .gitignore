@@ -1,0 +1,5 @@
+.venv/
+venv/
+__pycache__/
+anomaly_results.csv
+bulletin_week_*.docx
